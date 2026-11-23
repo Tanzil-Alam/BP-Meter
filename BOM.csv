@@ -1,0 +1,6 @@
+Item,Description,Quantity,Notes
+ESP8266 development board,Wi-Fi microcontroller board,1,Use a board with an analog input compatible with the pulse sensor output
+Analog pulse sensor,Heart rate sensor with analog signal output,1,Exact model is not specified in the project source
+Jumper wires,Connections between the sensor and board,3 or more,Use breadboard-compatible wires if needed
+Breadboard,For making the circuit without soldering,1,Optional
+USB cable,Power and firmware upload for the ESP8266 board,1,Connector type depends on the board

@@ -23,3 +23,10 @@ Place the ESP8266 board and pulse sensor on a stable surface, then connect them 
 ## How it works
 
 The firmware samples the analog sensor signal, smooths changes, and looks for repeating pulse peaks. It calculates an estimated BPM from the time between detected beats and updates the web page. The page refreshes the displayed reading several times each second. Readings are estimates and should not be used to diagnose or monitor a health condition.
+
+<img width="1263" height="591" alt="image" src="https://github.com/user-attachments/assets/fe9c10a8-a035-4a5a-84c1-73996825ac77" />
+
+
+
+https://github.com/user-attachments/assets/c85c7159-59b2-4e90-bbae-e7cccbcc9604
+

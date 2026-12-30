@@ -1,6 +1,7 @@
-Item,Description,Quantity,Notes
-ESP8266 development board,Wi-Fi microcontroller board,1,Use a board with an analog input compatible with the pulse sensor output
-Analog pulse sensor,Heart rate sensor with analog signal output,1,Exact model is not specified in the project source
-Jumper wires,Connections between the sensor and board,3 or more,Use breadboard-compatible wires if needed
-Breadboard,For making the circuit without soldering,1,Optional
-USB cable,Power and firmware upload for the ESP8266 board,1,Connector type depends on the board
+Item,Description,Quantity,Status,BuyLink,UnitPrice,Currency,LineTotal,PriceCheckedDate,Notes
+NodeMCU ESP8266 development board,NodeMCU board listed; analog input A0 per README/BOM.csv/firmware,1,price not listed,,,,,,"Excluded from total: listed NodeMCU, but exact variant/USB connector and AliExpress price not specified; check variant and A0 voltage limit"
+Analog pulse sensor,Heart rate sensor with analog signal output to A0 per README/BOM.csv/firmware,1,not specified,,,,,,"Excluded from total: exact model not specified in source (BOM.csv states this); check model and supply/output voltage"
+Jumper wires,"Connections between sensor and board; 3 or more needed per BOM.csv; priced as 40-piece dupont pack",1,listed,"https://www.aliexpress.com/w/wholesale-dupont-cables.html",1.09,USD,1.09,2026-12-29,"AliExpress USD; AliExpress listing: 40PCS dupont jumper wire set at $1.09; promo pricing may apply; quantity is 1 pack; shipping excluded"
+Breadboard,For making the circuit without soldering per BOM.csv,1,not specified,,,,,,"Excluded from total: optional per BOM.csv; check whether one was used"
+USB cable,Power and firmware upload for the ESP8266 board per BOM.csv,1,not specified,,,,,,"Excluded from total: connector type depends on the (not specified) board; no buy link/price assigned"
+TOTAL (priced items only),AliExpress USD priced subtotal excluding shipping and not specified items,,,,,USD,1.09,2026-12-29,"Partial total only: jumper pack 1.09 USD; sensor not specified and NodeMCU price is not listed, so this is not the full build cost"

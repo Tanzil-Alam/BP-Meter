@@ -6,7 +6,7 @@ Despite the repository name, this project does not measure blood pressure. It on
 
 ## Files
 
-`heart_monitor.ino` contains the ESP8266 firmware, including the web server and heart rate calculation. `index.html` is a separate copy of the page shown by the firmware; the ESP8266 serves the page embedded in the sketch. `BOM.csv` lists the parts used to assemble the project. This project has no PCB or CAD files because it uses simple wired connections.
+`firmware/heart_monitor/heart_monitor.ino` contains the ESP8266 firmware, including the web server and heart rate calculation. `firmware/heart_monitor/index.html` is a separate copy of the page shown by the firmware; the ESP8266 serves the page embedded in the sketch. `BOM.csv` lists the parts used to assemble the project. This project has no PCB or CAD files because it uses simple wired connections.
 
 ## Parts
 
@@ -18,7 +18,7 @@ Connect the pulse sensor's power pin to the board's suitable supply pin, its gro
 
 ## Assembly and use
 
-Place the ESP8266 board and pulse sensor on a stable surface, then connect them as described above. Connect the board to a computer with a USB cable and upload `heart_monitor.ino` using the Arduino IDE with ESP8266 board support installed. Power the board, connect a phone or computer to the Wi-Fi network named `HeartMon`, and open `http://192.168.4.1` in a browser. The network has no password by default. Place a finger gently on the pulse sensor and wait for a reading; movement or poor sensor contact can affect the result.
+Place the ESP8266 board and pulse sensor on a stable surface, then connect them as described above. Connect the board to a computer with a USB cable and upload `firmware/heart_monitor/heart_monitor.ino` using the Arduino IDE with ESP8266 board support installed. Power the board, connect a phone or computer to the Wi-Fi network named `HeartMon`, and open `http://192.168.4.1` in a browser. The network has no password by default. Place a finger gently on the pulse sensor and wait for a reading; movement or poor sensor contact can affect the result.
 
 ## How it works
 
